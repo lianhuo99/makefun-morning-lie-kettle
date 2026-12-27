@@ -1,23 +1,26 @@
 #!/usr/bin/env python3
 """Negotiating With the Kettle.
 
-The morning lie: leave at 8:10 like a person with a plan, then brush teeth at 8:24 with one shoe on, negotiating with the kettle. This program writes that line to
-entry.txt and prints it. No network, no randomness,
-no secrets.
+The morning lie: leave at 8:10 like a person with a
+plan, then brush teeth at 8:24 with one shoe on,
+negotiating with the kettle. This program writes that
+line to entry.txt and prints it. No network, no
+randomness, no secrets.
 """
 
 import os
 
-# Why this line:
-# 8:10 plan versus 8:24 reality in one sentence.
-# One shoe on, negotiating with the kettle.
-# Three exact morning specifics a stranger recognizes.
-# Revision pass: re-read against the banana-baton finalist;
-# the kettle negotiation is the fresher ending, wording stays.
+# Why this line: 8:10 plan versus 8:24 reality in one
+# sentence; one shoe on, negotiating with the kettle;
+# three exact morning specifics a stranger recognizes.
+# It beat the raccoon-toast and banana-baton finalists
+# in pairwise elimination.
+# Revision pass after running it: the kettle ending
+# stays, the wording is already the sharpest version.
 ENTRY = (
-    "I tell myself I will leave at 8:10 like a person with a "
-    "plan, then I am brushing my teeth at 8:24 with one shoe "
-    "on, negotiating with the kettle."
+    "I tell myself I will leave at 8:10 like a person "
+    "with a plan, then I am brushing my teeth at 8:24 "
+    "with one shoe on, negotiating with the kettle."
 )
 
 
